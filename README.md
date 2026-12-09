@@ -153,9 +153,9 @@ flowchart LR
 
 ## 4. Dokumentasi Demonstrasi
 
-Rekaman layar (*screenrecord*) demonstrasi pengujian seluruh fitur CRUD pada keenam tabel beserta navigasi antarmuka tersedia pada folder `dokumentasi/`:
+Rekaman layar demonstrasi pengujian seluruh fitur CRUD pada keenam tabel beserta navigasi antarmuka tersedia pada folder `dokumentasi/`:
 
-- **Video Rekaman Layar:** [dokumentasi/screenrecord-dokumentasi.mp4](dokumentasi/screenrecord-dokumentasi.mp4)
+https://github.com/user-attachments/assets/e32c5f69-94c5-40b9-bffb-4984ee52c550
 
 ---
 
