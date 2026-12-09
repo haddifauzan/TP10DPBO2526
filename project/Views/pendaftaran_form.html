@@ -1,0 +1,34 @@
+<!-- Header halaman formulir pendaftaran -->
+<div class="page-header">
+    <h2>{{form_title}}</h2>
+</div>
+
+<!-- Formulir tambah/ubah data pendaftaran -->
+<form action="{{form_action}}" method="POST" class="form-grid">
+    <div class="form-group">
+        <label for="id_turnamen">Turnamen</label>
+        <select id="id_turnamen" name="id_turnamen" required>
+            {{turnamen_options}}
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="id_tim">Tim</label>
+        <select id="id_tim" name="id_tim" required>
+            {{tim_options}}
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="tanggal_daftar">Tanggal Daftar</label>
+        <input type="date" id="tanggal_daftar" name="tanggal_daftar" value="{{tanggal_daftar}}" required>
+    </div>
+    <div class="form-group">
+        <label for="status_verifikasi">Status Verifikasi</label>
+        <select id="status_verifikasi" name="status_verifikasi" required>
+            {{status_options}}
+        </select>
+    </div>
+    <div class="form-actions">
+        <button type="submit" class="btn btn-primary">Simpan</button>
+        <a href="index.php?entity=pendaftaran&action=list" class="btn btn-secondary">Batal</a>
+    </div>
+</form>

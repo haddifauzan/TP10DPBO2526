@@ -1,0 +1,25 @@
+<!-- Header halaman daftar turnamen -->
+<div class="page-header">
+    <h2>{{page_title}}</h2>
+    <a href="index.php?entity=turnamen&action=add" class="btn btn-primary">+ Tambah Turnamen</a>
+</div>
+
+<!-- Tabel daftar data turnamen -->
+<div class="table-wrap">
+    <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Nama Turnamen</th>
+                <th>Game</th>
+                <th>Tanggal Mulai</th>
+                <th>Total Hadiah</th>
+                <th>Status</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+            {{turnamen_rows}}
+        </tbody>
+    </table>
+</div>

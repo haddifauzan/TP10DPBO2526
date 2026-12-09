@@ -1,0 +1,25 @@
+<!-- Header halaman daftar pertandingan -->
+<div class="page-header">
+    <h2>{{page_title}}</h2>
+    <a href="index.php?entity=pertandingan&action=add" class="btn btn-primary">+ Tambah Pertandingan</a>
+</div>
+
+<!-- Tabel daftar data pertandingan -->
+<div class="table-wrap">
+    <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Turnamen</th>
+                <th>Pertandingan</th>
+                <th>Jadwal</th>
+                <th>Skor</th>
+                <th>Status</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+            {{pertandingan_rows}}
+        </tbody>
+    </table>
+</div>

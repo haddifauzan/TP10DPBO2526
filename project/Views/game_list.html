@@ -1,0 +1,22 @@
+<!-- Header halaman daftar game -->
+<div class="page-header">
+    <h2>{{page_title}}</h2>
+    <a href="index.php?entity=game&action=add" class="btn btn-primary">+ Tambah Game</a>
+</div>
+
+<!-- Tabel daftar data game -->
+<div class="table-wrap">
+    <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Nama Game</th>
+                <th>Genre</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+            {{game_rows}}
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,30 @@
+<!-- Header halaman formulir pemain -->
+<div class="page-header">
+    <h2>{{form_title}}</h2>
+</div>
+
+<!-- Formulir tambah/ubah data pemain -->
+<form action="{{form_action}}" method="POST" class="form-grid">
+    <div class="form-group">
+        <label for="id_tim">Tim</label>
+        <select id="id_tim" name="id_tim" required>
+            {{tim_options}}
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="nickname">Nickname</label>
+        <input type="text" id="nickname" name="nickname" value="{{nickname}}" required>
+    </div>
+    <div class="form-group">
+        <label for="nama_asli">Nama Asli</label>
+        <input type="text" id="nama_asli" name="nama_asli" value="{{nama_asli}}" required>
+    </div>
+    <div class="form-group">
+        <label for="role">Role</label>
+        <input type="text" id="role" name="role" value="{{role}}" required>
+    </div>
+    <div class="form-actions">
+        <button type="submit" class="btn btn-primary">Simpan</button>
+        <a href="index.php?entity=pemain&action=list" class="btn btn-secondary">Batal</a>
+    </div>
+</form>

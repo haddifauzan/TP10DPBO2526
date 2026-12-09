@@ -1,0 +1,36 @@
+<!-- Header halaman formulir turnamen -->
+<div class="page-header">
+    <h2>{{form_title}}</h2>
+</div>
+
+<!-- Formulir tambah/ubah data turnamen -->
+<form action="{{form_action}}" method="POST" class="form-grid">
+    <div class="form-group">
+        <label for="id_game">Game</label>
+        <select id="id_game" name="id_game" required>
+            {{game_options}}
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="nama_turnamen">Nama Turnamen</label>
+        <input type="text" id="nama_turnamen" name="nama_turnamen" value="{{nama_turnamen}}" required>
+    </div>
+    <div class="form-group">
+        <label for="tanggal_mulai">Tanggal Mulai</label>
+        <input type="date" id="tanggal_mulai" name="tanggal_mulai" value="{{tanggal_mulai}}" required>
+    </div>
+    <div class="form-group">
+        <label for="hadiah_total">Total Hadiah (Rp)</label>
+        <input type="number" id="hadiah_total" name="hadiah_total" min="0" value="{{hadiah_total}}" required>
+    </div>
+    <div class="form-group">
+        <label for="status">Status</label>
+        <select id="status" name="status" required>
+            {{status_options}}
+        </select>
+    </div>
+    <div class="form-actions">
+        <button type="submit" class="btn btn-primary">Simpan</button>
+        <a href="index.php?entity=turnamen&action=list" class="btn btn-secondary">Batal</a>
+    </div>
+</form>

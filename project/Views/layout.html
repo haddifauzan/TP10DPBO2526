@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <!-- Metadata dan judul halaman dinamis -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{page_title}} - ArenaHub Esports</title>
+    <!-- Menghubungkan stylesheet light mode dari folder assets (dengan cache-buster) -->
+    <link rel="stylesheet" href="assets/style.css?v=3">
+</head>
+<body>
+    <!-- Ilustrasi vektor datar bertema Arena Esports pada latar belakang -->
+    <div class="bg-art" aria-hidden="true">
+        <div class="bg-blob blob-1"></div>
+        <div class="bg-blob blob-2"></div>
+        <div class="bg-blob blob-3"></div>
+        <svg class="bg-scene" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+            <!-- Awan lembut -->
+            <g fill="#ffffff" opacity="0.88">
+                <path d="M160 150c0-18 15-32 33-32 4-19 21-33 41-33 23 0 42 18 42 41 14 2 24 14 24 28 0 16-13 28-29 28H188c-16 0-28-14-28-32z"/>
+                <path d="M1130 190c0-15 12-27 27-27 4-16 18-28 35-28 19 0 35 15 35 34 12 2 21 12 21 24 0 13-11 24-25 24h-69c-13 0-24-12-24-27z"/>
+            </g>
+
+            <!-- Bintang dan aksen arena -->
+            <g opacity="0.6">
+                <path d="M1050 95l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#f59e0b"/>
+                <path d="M350 110l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#4f46e5"/>
+                <circle cx="1320" cy="340" r="7" fill="#06b6d4"/>
+                <circle cx="95" cy="420" r="8" fill="#10b981"/>
+            </g>
+
+            <!-- Gelombang panggung arena bawah -->
+            <path d="M0 780 Q 340 695 720 765 T 1440 735 L 1440 900 L 0 900 Z" fill="#e0e7ff" opacity="0.8"/>
+            <path d="M0 825 Q 420 760 860 820 T 1440 795 L 1440 900 L 0 900 Z" fill="#cffafe" opacity="0.85"/>
+
+            <!-- Trofi juara datar di sisi kiri -->
+            <g transform="translate(120, 745) rotate(-4)">
+                <path d="M22 10 H82 V46 C82 66 68 78 52 78 C36 78 22 66 22 46 Z" fill="#f59e0b"/>
+                <path d="M22 18 H6 C6 38 14 48 24 48" fill="none" stroke="#d97706" stroke-width="6" stroke-linecap="round"/>
+                <path d="M82 18 H98 C98 38 90 48 80 48" fill="none" stroke="#d97706" stroke-width="6" stroke-linecap="round"/>
+                <rect x="44" y="76" width="16" height="18" fill="#d97706"/>
+                <rect x="28" y="92" width="48" height="12" rx="5" fill="#1e293b"/>
+                <path d="M52 24l4 10 10 2-8 7 2 10-8-5-8 5 2-10-8-7 10-2z" fill="#fef3c7"/>
+            </g>
+
+            <!-- Gamepad datar di sisi kanan -->
+            <g transform="translate(1190, 755) rotate(5)">
+                <rect x="10" y="16" width="112" height="58" rx="26" fill="#4f46e5"/>
+                <rect x="30" y="34" width="22" height="8" rx="3" fill="#e0e7ff"/>
+                <rect x="37" y="27" width="8" height="22" rx="3" fill="#e0e7ff"/>
+                <circle cx="88" cy="34" r="5" fill="#fde047"/>
+                <circle cx="100" cy="45" r="5" fill="#34d399"/>
+                <circle cx="88" cy="56" r="5" fill="#f87171"/>
+                <circle cx="76" cy="45" r="5" fill="#22d3ee"/>
+            </g>
+        </svg>
+    </div>
+
+    <!-- Kontainer utama di atas latar ilustrasi -->
+    <div class="container">
+        <!-- Bilah navigasi utama untuk keenam entitas -->
+        <nav class="navbar">
+            <a class="brand" href="index.php?entity=turnamen&action=list">ArenaHub Esports</a>
+            <div class="nav-links">
+                <a class="{{nav_game}}" href="index.php?entity=game&action=list">Game</a>
+                <a class="{{nav_turnamen}}" href="index.php?entity=turnamen&action=list">Turnamen</a>
+                <a class="{{nav_tim}}" href="index.php?entity=tim&action=list">Tim</a>
+                <a class="{{nav_pemain}}" href="index.php?entity=pemain&action=list">Pemain</a>
+                <a class="{{nav_pendaftaran}}" href="index.php?entity=pendaftaran&action=list">Pendaftaran</a>
+                <a class="{{nav_pertandingan}}" href="index.php?entity=pertandingan&action=list">Pertandingan</a>
+            </div>
+        </nav>
+
+        <!-- Kartu isi halaman yang di-bind oleh ViewModel -->
+        <main class="card">
+            {{content}}
+        </main>
+    </div>
+</body>
+</html>

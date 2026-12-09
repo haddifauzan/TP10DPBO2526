@@ -1,0 +1,20 @@
+<!-- Header halaman formulir game -->
+<div class="page-header">
+    <h2>{{form_title}}</h2>
+</div>
+
+<!-- Formulir tambah/ubah data game -->
+<form action="{{form_action}}" method="POST" class="form-grid">
+    <div class="form-group">
+        <label for="nama_game">Nama Game</label>
+        <input type="text" id="nama_game" name="nama_game" value="{{nama_game}}" required>
+    </div>
+    <div class="form-group">
+        <label for="genre">Genre</label>
+        <input type="text" id="genre" name="genre" value="{{genre}}" required>
+    </div>
+    <div class="form-actions">
+        <button type="submit" class="btn btn-primary">Simpan</button>
+        <a href="index.php?entity=game&action=list" class="btn btn-secondary">Batal</a>
+    </div>
+</form>

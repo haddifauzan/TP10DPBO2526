@@ -1,0 +1,23 @@
+<!-- Header halaman daftar tim -->
+<div class="page-header">
+    <h2>{{page_title}}</h2>
+    <a href="index.php?entity=tim&action=add" class="btn btn-primary">+ Tambah Tim</a>
+</div>
+
+<!-- Tabel daftar data tim -->
+<div class="table-wrap">
+    <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Nama Tim</th>
+                <th>Divisi Game</th>
+                <th>Asal Kota</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+            {{tim_rows}}
+        </tbody>
+    </table>
+</div>

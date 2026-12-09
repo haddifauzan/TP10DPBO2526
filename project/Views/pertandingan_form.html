@@ -1,0 +1,48 @@
+<!-- Header halaman formulir pertandingan -->
+<div class="page-header">
+    <h2>{{form_title}}</h2>
+</div>
+
+<!-- Formulir tambah/ubah data pertandingan -->
+<form action="{{form_action}}" method="POST" class="form-grid">
+    <div class="form-group">
+        <label for="id_turnamen">Turnamen</label>
+        <select id="id_turnamen" name="id_turnamen" required>
+            {{turnamen_options}}
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="id_tim_a">Tim A</label>
+        <select id="id_tim_a" name="id_tim_a" required>
+            {{tim_a_options}}
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="id_tim_b">Tim B</label>
+        <select id="id_tim_b" name="id_tim_b" required>
+            {{tim_b_options}}
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="jadwal">Jadwal</label>
+        <input type="datetime-local" id="jadwal" name="jadwal" value="{{jadwal}}" required>
+    </div>
+    <div class="form-group">
+        <label for="skor_a">Skor Tim A</label>
+        <input type="number" id="skor_a" name="skor_a" min="0" value="{{skor_a}}" required>
+    </div>
+    <div class="form-group">
+        <label for="skor_b">Skor Tim B</label>
+        <input type="number" id="skor_b" name="skor_b" min="0" value="{{skor_b}}" required>
+    </div>
+    <div class="form-group">
+        <label for="status">Status</label>
+        <select id="status" name="status" required>
+            {{status_options}}
+        </select>
+    </div>
+    <div class="form-actions">
+        <button type="submit" class="btn btn-primary">Simpan</button>
+        <a href="index.php?entity=pertandingan&action=list" class="btn btn-secondary">Batal</a>
+    </div>
+</form>

@@ -1,0 +1,26 @@
+<!-- Header halaman formulir tim -->
+<div class="page-header">
+    <h2>{{form_title}}</h2>
+</div>
+
+<!-- Formulir tambah/ubah data tim -->
+<form action="{{form_action}}" method="POST" class="form-grid">
+    <div class="form-group">
+        <label for="id_game">Divisi Game</label>
+        <select id="id_game" name="id_game" required>
+            {{game_options}}
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="nama_tim">Nama Tim</label>
+        <input type="text" id="nama_tim" name="nama_tim" value="{{nama_tim}}" required>
+    </div>
+    <div class="form-group">
+        <label for="asal_kota">Asal Kota</label>
+        <input type="text" id="asal_kota" name="asal_kota" value="{{asal_kota}}" required>
+    </div>
+    <div class="form-actions">
+        <button type="submit" class="btn btn-primary">Simpan</button>
+        <a href="index.php?entity=tim&action=list" class="btn btn-secondary">Batal</a>
+    </div>
+</form>

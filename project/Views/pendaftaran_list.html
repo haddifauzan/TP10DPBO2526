@@ -1,0 +1,24 @@
+<!-- Header halaman daftar pendaftaran -->
+<div class="page-header">
+    <h2>{{page_title}}</h2>
+    <a href="index.php?entity=pendaftaran&action=add" class="btn btn-primary">+ Tambah Pendaftaran</a>
+</div>
+
+<!-- Tabel daftar data pendaftaran -->
+<div class="table-wrap">
+    <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Turnamen</th>
+                <th>Tim</th>
+                <th>Tanggal Daftar</th>
+                <th>Status Verifikasi</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+            {{pendaftaran_rows}}
+        </tbody>
+    </table>
+</div>

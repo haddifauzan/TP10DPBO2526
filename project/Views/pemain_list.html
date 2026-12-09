@@ -1,0 +1,24 @@
+<!-- Header halaman daftar pemain -->
+<div class="page-header">
+    <h2>{{page_title}}</h2>
+    <a href="index.php?entity=pemain&action=add" class="btn btn-primary">+ Tambah Pemain</a>
+</div>
+
+<!-- Tabel daftar data pemain -->
+<div class="table-wrap">
+    <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Nickname</th>
+                <th>Nama Asli</th>
+                <th>Tim</th>
+                <th>Role</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+            {{pemain_rows}}
+        </tbody>
+    </table>
+</div>
